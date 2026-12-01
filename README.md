@@ -1,7 +1,8 @@
 ### Jan Kordylewski
 
 Frontend engineer and technical lead in Chicago — design systems, component
-libraries, and accessible UI. <!--Twenty years in.--> <!-- Currently at Northern Trust. --> Available for freelance and lead roles. Let’s talk.
+libraries, and accessible UI. <!--Twenty years in.--> <!-- Currently at Northern Trust. --> 
+Available for freelance and lead roles. Let’s talk.
 
 Client work is not public and many personal projects are not either. Public repos are mostly experiments and forks.
 Portfolio at [jkordy.dev](https://jkordy.dev) · art at [jkordy.art](https://jkordy.art) · 🦑
