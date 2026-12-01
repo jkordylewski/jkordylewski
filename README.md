@@ -7,7 +7,10 @@ All client work stays behind NDAs; this account is for experiments and forks.
 Portfolio at [jkordy.dev](https://jkordy.dev) · art at [jkordy.art](https://jkordy.art) · 🦑
 
 #### Core languages: 
-JavaScript, TypeScript, HTML5, CSS3, SCSS/Sass, PHP, Swift, C#, Java, Python
+JavaScript, TypeScript, HTML5, CSS3, SCSS/Sass, PHP
+
+#### Secondary / exposure languages:
+Swift (shipped iOS work), C# (course project)
 
 #### Frameworks & libraries: 
 React, Redux, React Native, Vue (2.x), Angular, Next.js, Gatsby, Node.js, GraphQL, jQuery, Dojo, Backbone.js
